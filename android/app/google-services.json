@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "387396870574",
+    "project_id": "universal-fast-food",
+    "storage_bucket": "universal-fast-food.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:387396870574:android:cec0dc56cbd27e8e44683f",
+        "android_client_info": {
+          "package_name": "com.universalfastfood.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7yrjEHlSmjMo5Xhr2-fg6UAiqVa2XQaQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

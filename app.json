@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "universal-fast-food",
+    "slug": "universal-fast-food",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.kimmy333.universalfastfood"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "EXPO_PUBLIC_FIREBASE_API_KEY": "AIzaSyC7yrjEHlSmjMo5Xhr2-fg6UAiqVa2XQaQ",
+      "EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN": "your_project_id.firebaseapp.com",
+      "EXPO_PUBLIC_FIREBASE_PROJECT_ID": "universal-fast-food",
+      "EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET": "universal-fast-food.appspot.com",
+      "EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID": "387396870574",
+      "EXPO_PUBLIC_FIREBASE_APP_ID": "1:387396870574:android:cec0dc56cbd27e8e44683f"
+    }
+  }
+}

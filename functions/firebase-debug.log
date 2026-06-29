@@ -1,0 +1,35 @@
+[debug] [2025-05-25T14:54:48.303Z] ----------------------------------------------------------------------
+[debug] [2025-05-25T14:54:48.304Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\peran\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only functions
+[debug] [2025-05-25T14:54:48.304Z] CLI Version:   14.3.0
+[debug] [2025-05-25T14:54:48.305Z] Platform:      win32
+[debug] [2025-05-25T14:54:48.305Z] Node Version:  v20.17.0
+[debug] [2025-05-25T14:54:48.305Z] Time:          Sun May 25 2025 22:54:48 GMT+0800 (Philippine Standard Time)
+[debug] [2025-05-25T14:54:48.305Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-05-25T14:54:48.423Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-05-25T14:54:48.424Z] > authorizing via signed-in user (boruto321133@gmail.com)
+[debug] [2025-05-25T14:54:48.424Z] [iam] checking project universal-fast-food for permissions ["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]
+[debug] [2025-05-25T14:54:48.424Z] Checked if tokens are valid: true, expires at: 1748185812312
+[debug] [2025-05-25T14:54:48.425Z] Checked if tokens are valid: true, expires at: 1748185812312
+[debug] [2025-05-25T14:54:48.425Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/universal-fast-food:testIamPermissions [none]
+[debug] [2025-05-25T14:54:48.425Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/universal-fast-food:testIamPermissions x-goog-quota-user=projects/universal-fast-food
+[debug] [2025-05-25T14:54:48.425Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/universal-fast-food:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]}
+[debug] [2025-05-25T14:54:56.120Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/universal-fast-food:testIamPermissions 200
+[debug] [2025-05-25T14:54:56.121Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/universal-fast-food:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]}
+[debug] [2025-05-25T14:54:56.121Z] Checked if tokens are valid: true, expires at: 1748185812312
+[debug] [2025-05-25T14:54:56.121Z] Checked if tokens are valid: true, expires at: 1748185812312
+[debug] [2025-05-25T14:54:56.121Z] >>> [apiv2][query] POST https://iam.googleapis.com/v1/projects/universal-fast-food/serviceAccounts/universal-fast-food@appspot.gserviceaccount.com:testIamPermissions [none]
+[debug] [2025-05-25T14:54:56.122Z] >>> [apiv2][body] POST https://iam.googleapis.com/v1/projects/universal-fast-food/serviceAccounts/universal-fast-food@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[debug] [2025-05-25T14:55:02.994Z] <<< [apiv2][status] POST https://iam.googleapis.com/v1/projects/universal-fast-food/serviceAccounts/universal-fast-food@appspot.gserviceaccount.com:testIamPermissions 200
+[debug] [2025-05-25T14:55:02.994Z] <<< [apiv2][body] POST https://iam.googleapis.com/v1/projects/universal-fast-food/serviceAccounts/universal-fast-food@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[info] 
+[info] === Deploying to 'universal-fast-food'...
+[info] 
+[info] i  deploying functions 
+[info] Running command: npm --prefix "$RESOURCE_DIR" run lint
+[debug] [2025-05-25T14:55:08.529Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\peran\AppData\Roaming\npm\node_modules\firebase-tools\lib\utils.js:270:49)
+    at listOnTimeout (node:internal/timers:581:17)
+    at process.processTimers (node:internal/timers:519:7)
+[error] 
+[error] Error: An unexpected error has occurred.
